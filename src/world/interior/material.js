@@ -2,7 +2,7 @@
 import * as THREE from 'three';
 import { tint } from '../mesh.js';
 
-const KIND = { plain: 0, stone: 1, perforated: 2, terracotta: 3, oak: 4, checker: 5, ribbed: 6, lamp: 7, darkGlass: 8, grid: 9, speckle: 10, duct: 11 };
+const KIND = { plain: 0, stone: 1, perforated: 2, terracotta: 3, oak: 4, checker: 5, ribbed: 6, lamp: 7, darkGlass: 8, grid: 9, speckle: 10, duct: 11, maple: 12, gloss: 13, tile: 14, sandPanel: 15, fabric: 16 };
 /** A private copy of the colour, so the campus keeps its own surfaces for the same hex value. */
 export const paint = (hex, kind = 'plain', k = 1) => { const c = tint(hex, k); c.kind = KIND[kind]; return c; };
 
@@ -42,6 +42,16 @@ void room(inout vec3 c){
   else if (k == 9.) c *= (1. - .3 * max(line(q.x, .6, .008, f), line(q.y, .6, .008, f))) * (.97 + .06 * n2(q * 60.));
   else if (k == 10.) c *= .95 + .1 * n2(q * 160.);
   else if (k == 11.) c *= .8 + .3 * (1. - line(vP.x + vP.y * .1, .13, .008, f)) + .25 * n.y;
+  else if (k == 12.) { float t = floor(q.y / .07), u = q.x + h2(vec2(t, 1.)) * 2.; c *= (.93 + .1 * h2(vec2(t, floor(u / 1.6))) + (n2(vec2(q.x * 3., q.y * 60.)) - .5) * .08) * (1. - .25 * line(q.y, .07, .001, f)); gloss = .8; }
+  else if (k == 13.) gloss = .8;
+  else if (k == 14.) {
+    // Small tiles; on the floor, broad grey waves run across them.
+    if (flatish) { float s = q.y + sin(q.x * .45) * 1.1, b = .5 + .5 * sin(s * 2.1) * sin(s * .83 + 1.); c *= mix(1., .82, smoothstep(.62 - f, .62 + f, b)); gloss = .25; }
+    c *= (.97 + .05 * h2(floor(q / .1))) * (1. - .22 * max(line(q.x, .1, .002, f), line(q.y, .1, .002, f)));
+  } else if (k == 15. || k == 16.) {
+    vec2 s = k == 15. ? vec2(1.25, .62) : vec2(1.3, 2.1), t = floor(q / s); float j = max(line(q.x, s.x, .004, f), line(q.y, s.y, .004, f));
+    c *= .95 + .07 * h2(t + 9.) + (n2(q * (k == 15. ? 70. : 140.)) - .5) * .12; c = k == 15. ? c * (1. - .4 * j) : mix(c, vec3(.75), j * .6);
+  }
   // Pools under the lamps, and daylight that fades in from the glass front.
   vec2 cell = (fract((vP.xz - lamps.xy) / lamps.zw + .5) - .5) * lamps.zw;
   if (n.y > .6) c *= .93 + .16 * exp(-dot(cell, cell) * 1.1);

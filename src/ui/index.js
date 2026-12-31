@@ -18,7 +18,7 @@ export function createUI({ root, bus }) {
   let phase = 'boot'; // boot | title | play
   let data, content, game, drawMinimap, api;
   let stack = []; // open panels, innermost last
-  let near = null, viewing = null, wasLocked = false, usesLock = false, pausedAt = 0;
+  let near = null, room = '', viewing = null, wasLocked = false, usesLock = false, pausedAt = 0;
   let clock = 0, waypoint = null, travelling = false;
   const found = new Set();
   let settings = cleanSettings(store.get('settings'), { quality: coarse.matches ? 'low' : 'high', sensitivity: 1, sound: true, northUp: false });
@@ -229,11 +229,11 @@ export function createUI({ root, bus }) {
   bus.on('flyover', ({ id }) => { if (content) showCard(id); else viewing = id; });
   bus.on('near', ({ id }) => {
     near = id;
-    place.textContent = id ? name(id) : '';
-    if (id && !calm.matches) place.animate([{ opacity: 0, transform: 'translateY(6px)' }, {}], { duration: 220, easing: 'ease-out' });
+    place.textContent = room || (id ? name(id) : '');
+    if (id && !room && !calm.matches) place.animate([{ opacity: 0, transform: 'translateY(6px)' }, {}], { duration: 220, easing: 'ease-out' });
   });
-  // Rooms name themselves; a landmark's own name follows through 'near' where there is one.
-  bus.on('room', ({ name: text }) => { near = null; place.textContent = text; });
+  // Rooms name themselves, and keep that name while the landmark around them is near.
+  bus.on('room', ({ name: text }) => { near = null; room = text; place.textContent = text; });
   bus.on('fade', ({ on }) => fade.classList.toggle('on', on));
   bus.on('discover', ({ id }) => {
     if (found.has(id)) return;

@@ -69,6 +69,14 @@ export function createLayout(data) {
   entry.at = (d, t) => [31.4 - 0.9533 * d - 0.302 * t, -1.8 - 0.302 * d + 0.9533 * t];
   entry.of = (x, z) => [-0.9533 * (x - 31.4) - 0.302 * (z + 1.8), -0.302 * (x - 31.4) + 0.9533 * (z + 1.8)];
 
+  // Ways in: the room each leads to, its middle on the wall, and where you stand just outside.
+  // The athletic doors open east onto the deck (seen from inside); which wall the auditorium's doors are in is a guess.
+  const doors = [
+    { to: 'lobby', at: entry.at(entry.front, entry.doors), out: entry.at(entry.front - 1.3, entry.doors), text: 'E to go inside' },
+    { to: 'athletics', at: uv(65.5, 101), out: uv(66.7, 101), text: 'E to enter the Athletic Building' },
+    { to: 'auditorium', at: [29.8, -42.1], out: [28.47, -42.53], text: 'E to enter the auditorium' },
+  ];
+
   // The upper stretch runs under the lifted front of the cafeteria.
   const drive = resample(smooth([[91, 61], [85, 60.2], [79.5, 59], [69.5, 55.4], [59.8, 50.2], [53.2, 45.4], [47.8, 38.4], [44.4, 29.5], [44.1, 22.5], [45.3, 16], [47.7, 9.3], [49.9, 3], [51.4, -2.5], [52, -8.5], [50, -14.5], [45.5, -18.7], [40, -20.3], [34, -19.6], [28.9, -16], [25.6, -11], [23.7, -6.5], [22, 0], [20.2, 6], [18.4, 12], [17.6, 17], [17.9, 22], [18.9, 27], [20.6, 33], [23.4, 39.5], [26.9, 45], [30.9, 50.5], [34.7, 55.5], [34.7, 60]], 3), 2);
   const island = { x: 36.5, z: 70.3, a: 4.6, b: 1.7, rot: 1.3 };
@@ -138,5 +146,5 @@ export function createLayout(data) {
   const goalAt = (v, dir) => { const [x, z] = uv(W / 2, v); return { x, z, heading: Math.atan2(-V[0] * dir, -V[1] * dir), width: 7.32, height: 2.44 }; };
   const goals = [goalAt(3, 1), goalAt(L - 3, -1)];
 
-  return { entry, sand, cap, screen, W, L, U, V, uv, toUV, seen, field, deck, lawn, rim, campus, cut, drive, island, south, itaewon, lane, busRoute, blocks, upper, solid, soffit, lift, columns, E, roof, links, walk, wing, goals };
+  return { entry, doors, sand, cap, screen, W, L, U, V, uv, toUV, seen, field, deck, lawn, rim, campus, cut, drive, island, south, itaewon, lane, busRoute, blocks, upper, solid, soffit, lift, columns, E, roof, links, walk, wing, goals };
 }

@@ -45,7 +45,7 @@ net: new THREE.MeshBasicMaterial({ map: meshTexture(), transparent: true, side: 
   const built = {};
 
   return {
-    door: layout.entry.at(layout.entry.front, layout.entry.doors), out: layout.entry.at(layout.entry.front - 1.3, layout.entry.doors),
+    doors: layout.doors,
     /** Builds a room on its first visit; the outdoors stays as it is. */
     async openRoom(id) {
       rooms ??= import('./interior/index.js').catch(err => { rooms = null; throw err; }); // try again next time

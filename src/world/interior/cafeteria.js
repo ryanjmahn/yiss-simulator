@@ -11,7 +11,7 @@ export const cafeteriaLight = { lamps: [-3.05, 2.6, 2.9, 3.95], lampAt: [2.7, 0.
 export const cafeteriaView = { eye: [2.5, 1.7, -2.5], ground: -9 };
 const SERVERY = -31, LOW = 2.7;
 
-export function buildCafeteria(B, G, scene, mat) {
+export function buildCafeteria(B, G, low, scene, mat) {
   const { x0: W, z1: S, slab: H, core: K } = C;
   B.flat(rect(W, 0, 0.1, S), 0, FLOOR); B.flat(rect(SERVERY, 0, 0, S), H, SLAB, true);
 

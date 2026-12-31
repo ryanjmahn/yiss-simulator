@@ -403,6 +403,14 @@ export function buildCampus(ctx) {
     { const { u0, u1, v0, flights, flight, risers, tread } = stairs, h = (FIELD - DECK) / (flights * risers);
       for (let k = 0; k < flights; k++) for (let i = 0; i < risers; i++) { const v = v0 - k * flight - i * tread, y = DECK + h * (k * risers + i + 1), e = i === risers - 1 ? v0 - (k + 1) * flight : v - tread; B.prism(orient([uv(u0 - 0.3, v), uv(u1 + 0.8, v), uv(u1 + 0.8, e), uv(u0 - 0.3, e)]), y - h - 0.05, y, '#cfc6b8', { top: '#dcd4c7' }); }
       for (const u of [u0 + 0.05, (u0 + u1) / 2, u1 - 0.15]) for (let k = 0; k < flights; k++) { const v = v0 - k * flight, y = DECK + h * risers * k; rail(uv(u, v - 0.1), uv(u, v - risers * tread), y, y + h * risers); } }
+    // Doors at deck level: the Athletic Building's under the walkway, the auditorium's straight across from them
+    for (const { at, out: o } of layout.doors.slice(1)) {
+      const l = len(at, o), n = [(o[0] - at[0]) / l, (o[1] - at[1]) / l], P = t => [at[0] - n[1] * t, at[1] + n[0] * t], H = DECK + 2.35, FR = '#a9b0b3', bar = (a, b, y0, y1, d = 0.2) => B.beam(P(a), P(b), y0, y1, -d, d, FR);
+      G.pane(P(-1.8), P(1.8), DECK + 0.05, H, 0.1, '#3f6f6c', 440, [0, 3.6, 0, 0.55]);
+      for (const t of [-1.8, -0.9, 0, 0.9, 1.8]) bar(t - 0.05, t + 0.05, DECK, H); bar(-1.85, 1.85, H - 0.12, H); bar(-1.85, 1.85, DECK, DECK + 0.12);
+      for (const t of [-0.14, 0.1]) B.beam(P(t), P(t + 0.04), DECK + 0.8, DECK + 1.6, -0.27, 0.27, '#f2f4f4');
+      F.flat(orient([[-1.7, 0.2], [1.7, 0.2], [1.7, 1.5], [-1.7, 1.5]].map(([t, d]) => [P(t)[0] + n[0] * d, P(t)[1] + n[1] * d])), DECK + 0.02, '#3b4144');
+    }
     // Upper level: white floor band and roof on square posts, dark rails, along the ramp and then across the foot of the stairs
     const hall = layout.wing.p, floor = [19.1, 20.7], arm = [[9.4, -44.3], [12.5, -43.35], [8.9, -31.9], [5.6, -33.1]]; // roofed half; the rest of the deck is open to the sky
    

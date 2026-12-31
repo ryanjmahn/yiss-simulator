@@ -155,8 +155,11 @@ function school(ctx, { data, plan }, px) {
     if (c.id === 'athletic-auditorium') { const gold = new Path2D(); trace(gold, GOLD, true); ctx.fillStyle = '#DDAA33'; ctx.fill(gold); }
     ctx.strokeStyle = '#4A3E36'; ctx.lineWidth = Math.max(0.35, 0.8 / px); ctx.lineJoin = 'miter'; ctx.stroke(one);
   }
-  // The front door, under the cafeteria: a mark on its east face, pointing in
-  fill('#BA0C2F', [plan.entry.at(-0.6, plan.entry.doors - 1.9), plan.entry.at(-0.6, plan.entry.doors + 1.9), plan.entry.at(2.8, plan.entry.doors)]);
+  // Ways in: a mark on the wall, pointing in. The front door's stands on the cafeteria's east face, above the terrace that leads to it.
+  for (const { to, at, out } of plan.doors) {
+    const [x, z] = to === 'lobby' ? plan.entry.at(-0.6, plan.entry.doors) : at, l = Math.hypot(at[0] - out[0], at[1] - out[1]), i = (at[0] - out[0]) / l, j = (at[1] - out[1]) / l;
+    fill('#BA0C2F', [[x - j * 1.9, z + i * 1.9], [x + j * 1.9, z - i * 1.9], [x + i * 3.4, z + j * 3.4]]);
+  }
 }
 
 export function paintLand(ctx, v, land, { mini = false } = {}) {

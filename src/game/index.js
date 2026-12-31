@@ -6,7 +6,7 @@ import { createBursts } from './effects.js';
 import { createInput } from './input.js';
 import { createRun } from './missions.js';
 import { DOOR, createVehicle } from './vehicle.js';
-import { E_IN, REACH as DOOR_REACH } from '../world/interior/plan.js';
+import { REACH as DOOR_REACH } from '../world/interior/plan.js';
 import { BUS_MAX, angleDiff, clamp, damp, headingTo, pushOutOfBox, safeSpot, stepPlayer } from './logic.js';
 
 const STORE = 'yiss:found';
@@ -33,7 +33,7 @@ const ALEFT = ['ArrowLeft'], ARIGHT = ['ArrowRight'], AUP = ['ArrowUp'], ADOWN =
 const LEFTS = [...LEFT, ...ALEFT], RIGHTS = [...RIGHT, ...ARIGHT], UPS = [...UP, ...AUP], DOWNS = [...DOWN, ...ADOWN];
 const DOOR_VIEW = 0.65; // camera yaw off the bus's heading that shows its door
 const FADE = 260; // ms, as long as the fade in style.css
-const FACING_OUT = Math.atan2(-0.9533, -0.302), TURN = FACING_OUT + Math.PI / 2; // rooms are drawn square; this turns them back to the building's line
+const TURN = Math.atan2(-0.9533, -0.302) + Math.PI / 2; // rooms are drawn square; this turns them back to the building's line
 const STEP_UP = 0.36; // the bus floor, as far as the feet are concerned
 
 export function createGame({ scene, camera, canvas, world, data, content, bus }) {
@@ -42,7 +42,7 @@ export function createGame({ scene, camera, canvas, world, data, content, bus })
   const settings = { sensitivity: 1, sound: true };
   const audio = createAudio();
   // The room the player is in, or null outdoors; and the walk through a door while it plays out.
-  let room = null, passage = null;
+  let room = null, passage = null, way = null; // way: the outside door last used
   const heightAt = (x, z) => (room ?? world).heightAt(x, z), collide = (p, r) => (room ?? world).collide(p, r);
   let found = new Set();
   try { found = new Set(JSON.parse(localStorage.getItem(STORE)) || []); } catch { /* storage blocked or corrupt */ }
@@ -212,10 +212,11 @@ export function createGame({ scene, camera, canvas, world, data, content, bus })
     near = null; // so the place name is announced afresh
     bus.emit('room', { name: to?.name ?? '' });
   };
+  const stepOut = () => place(...way.out, headingTo(...way.at, ...way.out));
   /** Back outdoors at once, for a journey that starts somewhere else. */
   function leaveRoom() {
     if (passage) { passage = null; bus.emit('fade', { on: false }); }
-    if (room) { setRoom(null); place(...world.out, FACING_OUT); }
+    if (room) { setRoom(null); stepOut(); }
   }
   /** Fade out, step into room `to` (null is outdoors), fade in. */
   async function pass(to) {
@@ -227,7 +228,7 @@ export function createGame({ scene, camera, canvas, world, data, content, bus })
       const next = to && await world.openRoom(to);
       if (passage !== mine) return;
       setRoom(next);
-      if (next) { const a = next.arrive(from); place(a.x, a.z, a.heading); } else place(...world.out, FACING_OUT);
+      if (next) { const a = next.arrive(from); place(a.x, a.z, a.heading); } else stepOut();
     } catch (err) {
       console.error(err);
       if (passage === mine) bus.emit('toast', { text: 'That door would not open. Check your connection and try again.' });
@@ -313,9 +314,10 @@ export function createGame({ scene, camera, canvas, world, data, content, bus })
     if (run?.m.id === 'late-for-class') return null;
     const c = Math.cos(drive.heading), s = Math.sin(drive.heading), dx = player.x - drive.x, dz = player.z - drive.z;
     const a = Math.max(0, Math.abs(dx * s + dz * c) - halfL), b = Math.max(0, Math.abs(dx * c - dz * s) - halfW);
-    if (!run && Math.hypot(player.x - world.door[0], player.z - world.door[1]) < DOOR_REACH) {
-      if (player.grounded && input.hit('KeyE')) { pass('lobby'); return null; }
-      return E_IN;
+    const door = !run && world.doors.find(d => Math.hypot(player.x - d.at[0], player.z - d.at[1]) < DOOR_REACH);
+    if (door) {
+      if (player.grounded && input.hit('KeyE')) { way = door; pass(door.to); return null; }
+      return door.text;
     }
     if (Math.hypot(a, b) > 2.5) return null;
     if (player.grounded && input.hit('KeyE')) { board(); return null; }
@@ -425,7 +427,7 @@ export function createGame({ scene, camera, canvas, world, data, content, bus })
       const p = pos();
       state.x = p.x; state.z = p.z; state.heading = p.heading;
       if (room) { [state.x, state.z] = room.toMap(p.x, p.z); state.heading += TURN; }
-      let best = room?.id === 'cafeteria' ? 'cafeteria' : null, gap = Infinity;
+      let best = room?.place ?? null, gap = Infinity;
       if (!room) for (const l of landmarks.values()) {
         const d = Math.hypot(l.x - p.x, l.z - p.z);
         if (d < (REACH[l.id] || 13) && d < gap) { best = l.id; gap = d; }
