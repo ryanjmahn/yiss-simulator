@@ -235,7 +235,7 @@
    "facts": [
     "The station opened on March 9, 2001.",
     "Its station number is 631.",
-    "Its neighbours on Line 6 are Itaewon and Beotigogae."
+    "Its neighbors on Line 6 are Itaewon and Beotigogae."
    ],
    "source": "https://en.wikipedia.org/wiki/Hangangjin_station",
    "factSources": [
@@ -248,7 +248,7 @@
    "name": "Blue Square",
    "nameKo": "블루스퀘어",
    "kicker": "Musicals and concerts",
-   "blurb": "A theatre complex down the road from school, with one hall for musicals and one for concerts.",
+   "blurb": "A theater complex down the road from school, with one hall for musicals and one for concerts.",
    "facts": [
     "It opened on November 4, 2011 with the musical Zorro.",
     "It is directly connected to Hangangjin Station.",
@@ -269,8 +269,8 @@
    "kicker": "On top of Namsan",
    "blurb": "The tower on the Namsan skyline. It began as a broadcasting tower and is now a symbol of the city.",
    "facts": [
-    "The tower is 236 metres tall.",
-    "Namsan, the hill below it, is about 270 metres high.",
+    "The tower is 236 meters tall.",
+    "Namsan, the hill below it, is about 270 meters high.",
     "Its observation decks opened to the public in October 1980.",
     "The name N Seoul Tower dates from a 2005 reopening."
    ],
@@ -344,7 +344,7 @@
    "id": "nics-oasis",
    "category": "Academics",
    "title": "NICS and Oasis",
-   "body": "YISS has two programs. NICS students take Bible class and go to weekly chapel. Oasis students take character education or philosophy and attend an assembly nicknamed Ossembly. Oasis is for students who practise a faith other than Christianity.",
+   "body": "YISS has two programs. NICS students take Bible class and go to weekly chapel. Oasis students take character education or philosophy and attend an assembly nicknamed Ossembly. Oasis is for students who practice a faith other than Christianity.",
    "source": "https://www.yisseoul.org/admissions/faq",
    "landmark": "high-school"
   },

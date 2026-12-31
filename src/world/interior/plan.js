@@ -6,7 +6,7 @@ import { createCollider } from '../collide.js';
 const range = (n, at) => Array.from({ length: n }, (_, i) => at(i));
 
 export const LOBBY = {
-  name: 'Main lobby', x0: -13, z1: 31, ceiling: 2.95,
+  name: 'Main Lobby', x0: -13, z1: 31, ceiling: 2.95,
   atrium: { x0: -7, z0: 20, z1: 28.5, top: 7, gallery: -10 },
   draught: { x0: -2.6, z0: 10.6, z1: 15.4 }, core: { x0: -6.4, x1: -1.2, z0: 17.4, z1: 20 }, lift: -5.2,
   columns: [[-7.45, 4.5], [-7.45, 20.5], [-7.45, 28.1]], half: 0.45,
@@ -27,11 +27,11 @@ export const ATHLETICS = {
   gym: -5, pool: 1.5, exit: 6.6, benches: [[-11.5, 9.3, 3], [-6, 9.3, 3]],
 };
 export const GYM = {
-  name: 'Main gym', x0: -34, z1: 24, ceiling: 9.5, columns: [], half: 0, door: -5,
+  name: 'Main Gym', x0: -34, z1: 24, ceiling: 9.5, columns: [], half: 0, door: -5,
   court: { x: -17, z: 13.6, l: 28, w: 15 }, stand: { x0: -32, x1: -2, z: 4.5, tiers: 6, rise: 0.33, tread: 0.75 },
 };
 export const POOL = {
-  name: 'Aquatics center', x0: -21, z1: 34, ceiling: 6.5, columns: [], half: 0, door: 26,
+  name: 'Aquatics Center', x0: -21, z1: 34, ceiling: 6.5, columns: [], half: 0, door: 26,
   water: { x0: -18, x1: -5, z0: 5, z1: 30, y: -0.12 }, lanes: 6,
 };
 // Heights are from the floor at the back; the seats slope down to the stage.

@@ -395,7 +395,7 @@ export function createFullMap({ data, content, state, found, name, drawings, hei
 
   // ---- Controls around the drawing ----
   const button = (label, onclick, props = {}) => h('button', { type: 'button', class: 'btn', onclick, ...props }, label);
-  const levels = { campus: button('Campus', () => switchTo('campus')), land: button('Neighbourhood', () => switchTo('land')) };
+  const levels = { campus: button('Campus', () => switchTo('campus')), land: button('Neighborhood', () => switchTo('land')) };
   function onLevel() { for (const [k, b] of Object.entries(levels)) b.setAttribute('aria-pressed', String(k === level)); }
   onLevel();
   const ruler = h('span', { class: 'ruler' });

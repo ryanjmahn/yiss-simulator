@@ -9,7 +9,7 @@ import {
 } from './logic.js';
 
 const DOORS = ['elementary', 'high-school', 'cafeteria', 'middle-school', 'athletic', 'auditorium'];
-const TITLES = { 'late-for-class': 'Late for class', 'penalty-kicks': 'Penalty kicks', 'bus-run': 'Bus run' };
+const TITLES = { 'late-for-class': 'Late for Class', 'penalty-kicks': 'Penalty Kicks', 'bus-run': 'Bus Run' };
 const LEFT = ['KeyA', 'ArrowLeft'], RIGHT = ['KeyD', 'ArrowRight'], DOWN = ['KeyS', 'ArrowDown'], UP = ['KeyW', 'ArrowUp'];
 
 // Each run has {m, update(dt), label(), end()}; update() reads the live game through g.

@@ -113,7 +113,7 @@ export const panels = {
         swatches('skin', 'Skin', SKIN), swatches('hair', 'Hair', HAIR), swatches('top', 'Top', TOPS),
         h('label', { class: 'check' }, h('input', {
           type: 'checkbox', checked: outfit.guardian, onchange: e => { outfit.guardian = e.target.checked; apply(); },
-        }), h('span', {}, 'Guardian costume', h('small', {}, 'Lamellar armour, inspired by Admiral Yi Sun-sin'))))),
+        }), h('span', {}, 'Guardian costume', h('small', {}, 'Lamellar armor, inspired by Admiral Yi Sun-sin'))))),
     };
   },
 
@@ -145,10 +145,10 @@ export const panels = {
       title: 'Controls',
       body: h('dl', { class: 'controls' }, ui.touch() ? [
         row('Left stick', 'Walk, or steer the bus'), row('Drag the view', 'Look around'), row('Run', 'Tap to switch running on or off'),
-        row('Jump', 'Jump'), row('Use', 'Do what the message on screen offers'),
+        row('Jump', 'Jump'), row('Use', 'Doors, the lift and the bus, when a message offers it'),
       ] : [
         row(['W', 'A', 'S', 'D'].map(key), 'Walk, or steer the bus'), row('Mouse', 'Look around. Scroll to zoom. Arrow keys work too'),
-        row(key('Shift'), 'Hold to run'), row(key('Space'), 'Jump, or brake the bus'), row(key('E'), 'Get on or off the bus'), row(key('H'), 'Bus horn'),
+        row(key('Shift'), 'Hold to run'), row(key('Space'), 'Jump, or brake the bus'), row(key('E'), 'Use doors, the lift and the bus'), row(key('H'), 'Bus horn'),
         row(key('M'), 'Map'), row(key('J'), 'Journal'), row(key('Esc'), 'Pause, and get the mouse back'),
       ]),
     };

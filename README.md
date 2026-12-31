@@ -13,7 +13,7 @@ Walk around Yongsan International School of Seoul in your browser: a 3D campus w
 - **Find 13 places** and collect journal entries about school life.
 - **Play three missions:** Late for Class, Penalty Kicks and Bus Run.
 - **Drive a yellow school bus** out of the gate and along Itaewon-ro.
-- **Open the map**, an illustrated drawing of the campus and the neighbourhood.
+- **Open the map**, an illustrated drawing of the campus and the neighborhood.
 - **Play on a phone** with touch controls.
 
 | | |
@@ -61,7 +61,7 @@ Plain JavaScript modules with [three.js](https://threejs.org) and [Vite](https:/
 
 | Folder | Contents |
 |---|---|
-| `src/world/` | Terrain, campus, streets, neighbourhood, trees, sky |
+| `src/world/` | Terrain, campus, streets, neighborhood, trees, sky |
 | `src/world/interior/` | Rooms you can enter |
 | `src/game/` | Player, camera, bus, missions, sound |
 | `src/ui/` | Menus, journal, illustrated map |
@@ -71,13 +71,13 @@ Plain JavaScript modules with [three.js](https://threejs.org) and [Vite](https:/
 
 ## How accurate is it?
 
-Buildings, roads and paths follow open map data and were checked by eye against public aerial and street photos. About 200 nearby roofs, the campus layout and some road markings were traced from aerial photos. No photos are included. Some things are estimates: several building heights, the size and layout of the rooms indoors, traffic light timing, and the backs of neighbouring buildings. It is always autumn, on purpose.
+Buildings, roads and paths follow open map data and were checked by eye against public aerial and street photos. About 200 nearby roofs, the campus layout and some road markings were traced from aerial photos. No photos are included. Some things are estimates: several building heights, the size and layout of the rooms indoors, traffic light timing, and the backs of neighboring buildings. It is always autumn, on purpose.
 
 There are no real people in it. Offices, private areas and security features are left out.
 
 ## Credits
 
-- Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), under the [Open Database License](https://opendatacommons.org/licenses/odbl/). `public/data/world.json` is derived from it and is available under the same licence.
+- Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), under the [Open Database License](https://opendatacommons.org/licenses/odbl/). `public/data/world.json` is derived from it and is available under the same license.
 - Extra building outlines from the [Overture Maps Foundation](https://docs.overturemaps.org/attribution/) (source dataset [doi:10.5281/zenodo.8174931](https://doi.org/10.5281/zenodo.8174931)).
 - Elevation from [Mapzen Terrain Tiles on AWS](https://registry.opendata.aws/terrain-tiles/).
 - Fonts: Barlow Condensed and IBM Plex Mono.

@@ -19,6 +19,7 @@ const VIEWS = {
   'high-school': { from: [19, 33], at: [-34, 13] },
   cafeteria: { from: [20, 10], at: [-4, -3] },
   'middle-school': { from: [31, -17], at: [-20, -32] },
+  athletic: { from: [26.5, -43.6], at: [21.7, -45.3] },
   auditorium: { from: [50, -10], at: [60, -42] },
   'bus-loop': { from: [26, 50], at: [27, 42] },
   hangangjin: { from: [87.4, 41.6], at: [90, 24] },
@@ -26,7 +27,7 @@ const VIEWS = {
   'n-seoul-tower': { from: [-1010, -1187], at: [-1100, -1187], pitch: 0.4 },
 };
 // Doors look at their building rather than at the landmark point on the ground.
-const BUILDING = { elementary: 'elementary-south', 'high-school': 'high', cafeteria: 'cafeteria', 'middle-school': 'middle', athletic: 'athletic-auditorium', auditorium: 'athletic-auditorium' };
+const BUILDING = { elementary: 'elementary-south', 'high-school': 'high', cafeteria: 'cafeteria', 'middle-school': 'middle', auditorium: 'athletic-auditorium' };
 
 const LEFT = ['KeyA'], RIGHT = ['KeyD'], UP = ['KeyW'], DOWN = ['KeyS'], SHIFT = ['ShiftLeft', 'ShiftRight'], SPACE = ['Space'];
 const ALEFT = ['ArrowLeft'], ARIGHT = ['ArrowRight'], AUP = ['ArrowUp'], ADOWN = ['ArrowDown'];
@@ -381,13 +382,13 @@ export function createGame({ scene, camera, canvas, world, data, content, bus })
       state.x = s.x; state.z = s.z; state.heading = player.heading;
     },
     startMission(id) {
-      if (room || passage) { api.resume(); return bus.emit('toast', { text: 'Go outside first. Challenges start outdoors.' }); }
+      if (room || passage) { api.resume(); return bus.emit('toast', { text: 'Go outside first. Missions start outdoors.' }); }
       cancelMission();
       if (state.mode === 'title') api.start(); else api.resume();
       endTrip();
       if (id === 'penalty-kicks') { setVehicle(null); player.y = heightAt(player.x, player.z); }
       run = createRun(id, g);
-      if (!run) return bus.emit('toast', { text: 'That challenge is not available' });
+      if (!run) return bus.emit('toast', { text: 'That mission is not available' });
       input.clear();
       view.snap = true;
       if (!run.fixed) eye.crane(1.3); else eye.stop();

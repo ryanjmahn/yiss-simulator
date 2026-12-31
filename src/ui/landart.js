@@ -10,7 +10,7 @@ const ORDER = ['pedestrian', 'service', 'residential', 'unclassified', 'tertiary
 // How each school block reads from above: short name and roof colour.
 export const BLOCKS = {
   'elementary-south': ['Elementary', '#94493A', '#fff'], 'elementary-north': ['Elementary', '#F6F4EE', '#00224F'], high: ['High School', '#94493A', '#fff'],
-  cafeteria: ['Cafeteria', '#F6F4EE', '#00224F'], middle: ['Middle School', '#94493A', '#fff'], 'athletic-auditorium': ['Athletics', '#BDB6A8', '#00224F'],
+  cafeteria: ['Cafeteria', '#F6F4EE', '#00224F'], middle: ['Middle School', '#94493A', '#fff'], 'athletic-auditorium': ['Auditorium', '#BDB6A8', '#00224F'],
 };
 export const PLACES = [
   { name: 'Namsan', ko: '남산', x: -900, z: -900, size: 24 }, { name: 'Hannam-dong', ko: '한남동', x: 420, z: 330, size: 21 },

@@ -28,6 +28,7 @@ export function createInput({ canvas, active, onGesture, onLock }) {
   document.addEventListener('visibilitychange', () => document.hidden && clear());
 
   const lock = () => {
+    if (matchMedia('(pointer: coarse)').matches) return; // a captured pointer would take every tap away from the buttons
     try { canvas.requestPointerLock?.()?.catch?.(() => {}); } catch { /* dragging still looks around */ }
   };
   canvas.addEventListener('pointerdown', e => {
