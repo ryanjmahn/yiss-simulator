@@ -9,7 +9,7 @@ Walk around Yongsan International School of Seoul in your browser: a 3D campus w
 ## What you can do
 
 - **Explore the campus on foot**, from the gate and the winding staircase to the field and tennis courts.
-- **Go inside:** the main lobby, and the cafeteria by lift.
+- **Go inside:** the main lobby, the cafeteria (by lift), the auditorium, the main gym and the pool. The auditorium and Athletic Building doors face each other on the deck at the foot of the field stairs.
 - **Find 13 places** and collect journal entries about school life.
 - **Play three missions:** Late for Class, Penalty Kicks and Bus Run.
 - **Drive a yellow school bus** out of the gate and along Itaewon-ro.
@@ -20,6 +20,8 @@ Walk around Yongsan International School of Seoul in your browser: a 3D campus w
 |---|---|
 | ![The staircase up to the main entrance](docs/stairs.jpg) | ![Walking past the bus court](docs/play.jpg) |
 | ![The cafeteria](docs/cafeteria.jpg) | ![The illustrated campus map](docs/map.jpg) |
+| ![The main gym](docs/gym.jpg) | ![The pool](docs/pool.jpg) |
+| ![The auditorium](docs/auditorium.jpg) | |
 
 ## Run it
 
