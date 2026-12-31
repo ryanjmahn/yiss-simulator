@@ -1,0 +1,700 @@
+{
+ "school": {
+  "name": "Yongsan International School of Seoul",
+  "nameKo": "서울용산국제학교",
+  "tagline": "Truth, excellence, diversity",
+  "facts": [
+   {
+    "label": "High school students",
+    "value": "289 (2026-27)",
+    "source": "https://drive.google.com/file/d/1yzTEPJvMYO70pLk1YJlDTtNwE6_FmylF/view"
+   },
+   {
+    "label": "Whole school, K-12",
+    "value": "985 students (2026-27)",
+    "source": "https://drive.google.com/file/d/1yzTEPJvMYO70pLk1YJlDTtNwE6_FmylF/view"
+   },
+   {
+    "label": "Credits to graduate",
+    "value": "24",
+    "source": "https://drive.google.com/file/d/1yzTEPJvMYO70pLk1YJlDTtNwE6_FmylF/view"
+   },
+   {
+    "label": "AP classes offered",
+    "value": "27",
+    "source": "https://www.yisseoul.org/about"
+   },
+   {
+    "label": "AP exams taken",
+    "value": "508 (2026)",
+    "source": "https://drive.google.com/file/d/1yzTEPJvMYO70pLk1YJlDTtNwE6_FmylF/view"
+   },
+   {
+    "label": "Average high school class",
+    "value": "13 students (2026-27)",
+    "source": "https://drive.google.com/file/d/1yzTEPJvMYO70pLk1YJlDTtNwE6_FmylF/view"
+   },
+   {
+    "label": "Athletic teams",
+    "value": "28",
+    "source": "https://www.yisseoul.org/student-life/athletics"
+   },
+   {
+    "label": "Countries represented",
+    "value": "25 (2026-27)",
+    "source": "https://drive.google.com/file/d/1yzTEPJvMYO70pLk1YJlDTtNwE6_FmylF/view"
+   },
+   {
+    "label": "On this campus since",
+    "value": "2006",
+    "source": "https://www.yisseoul.org/about/history"
+   },
+   {
+    "label": "Mascot",
+    "value": "The Guardian, inspired by Admiral Yi Sun-sin",
+    "source": "https://www.yisseoul.org/about"
+   }
+  ]
+ },
+ "landmarks": {
+  "main-gate": {
+   "name": "Main Gate",
+   "nameKo": "정문",
+   "kicker": "Start here",
+   "blurb": "The way in from Itaewon-ro. The entrance area was rebuilt in 2017 with a new gate, sidewalks and planting.",
+   "facts": [
+    "The 2017 work also added terraced seating and a metallic mosaic facade.",
+    "The school address is 285 Itaewon-ro, Yongsan-gu.",
+    "YISS moved to this campus in 2006."
+   ],
+   "source": "https://en.wikipedia.org/wiki/Yongsan_International_School_of_Seoul",
+   "factSources": [
+    "https://en.wikipedia.org/wiki/Yongsan_International_School_of_Seoul",
+    "https://www.yisseoul.org/about",
+    "https://www.yisseoul.org/about/history"
+   ]
+  },
+  "elementary": {
+   "name": "Elementary School",
+   "nameKo": "초등학교",
+   "kicker": "Kindergarten to grade 5",
+   "blurb": "The youngest Guardians learn here, from kindergarten through 5th grade.",
+   "facts": [
+    "Korean and Mandarin are both listed among elementary subjects.",
+    "The yearly WALKaSOCKathon teaches children about helping others.",
+    "During Experience Korea week, every grade made its own kimbap."
+   ],
+   "source": "https://drive.google.com/file/d/1z0-rIRdguNFUWUh65BFeH2PUAQn2olA8/view",
+   "factSources": [
+    "https://drive.google.com/file/d/1z0-rIRdguNFUWUh65BFeH2PUAQn2olA8/view",
+    "https://drive.google.com/file/d/1z0-rIRdguNFUWUh65BFeH2PUAQn2olA8/view",
+    "https://www.yisseoul.org/news/experience-korea-25"
+   ]
+  },
+  "high-school": {
+   "name": "High School",
+   "nameKo": "고등학교",
+   "kicker": "Grades 9 to 12",
+   "blurb": "Four years, 24 credits and a long list of AP courses. The 2026-27 profile counts 289 high school students.",
+   "facts": [
+    "The average class has 13 students (2026-27).",
+    "There are 9 students for each faculty member (2026-27).",
+    "Students took 508 AP exams in 2026, with an average score of 4.06.",
+    "YISS does not rank its students."
+   ],
+   "source": "https://drive.google.com/file/d/1yzTEPJvMYO70pLk1YJlDTtNwE6_FmylF/view",
+   "factSources": [
+    "https://drive.google.com/file/d/1yzTEPJvMYO70pLk1YJlDTtNwE6_FmylF/view",
+    "https://drive.google.com/file/d/1yzTEPJvMYO70pLk1YJlDTtNwE6_FmylF/view",
+    "https://drive.google.com/file/d/1yzTEPJvMYO70pLk1YJlDTtNwE6_FmylF/view",
+    "https://drive.google.com/file/d/1yzTEPJvMYO70pLk1YJlDTtNwE6_FmylF/view"
+   ]
+  },
+  "cafeteria": {
+   "name": "Cafeteria",
+   "nameKo": "학생식당",
+   "kicker": "Hot lunch",
+   "blurb": "Hot meals are cooked for every school day, with two main choices to pick from.",
+   "facts": [
+    "Students can eat until they are full for one set price.",
+    "Boneless and halal options are available.",
+    "A deli inside sells snacks, drinks, desserts and lunch items."
+   ],
+   "source": "https://www.yisseoul.org/about/services",
+   "factSources": [
+    "https://www.yisseoul.org/about/services",
+    "https://www.yisseoul.org/about/services",
+    "https://www.yisseoul.org/about/services"
+   ]
+  },
+  "middle-school": {
+   "name": "Middle School",
+   "nameKo": "중학교",
+   "kicker": "Grades 6 to 8",
+   "blurb": "The bridge between elementary and high school, with core classes and short exploratory courses.",
+   "facts": [
+    "Core subjects include either Bible or philosophy.",
+    "Exploratories range from robotics to drama and entrepreneurship.",
+    "Field Day 2026 split students into red, blue, white and black teams."
+   ],
+   "source": "https://www.yisseoul.org/academics/middle",
+   "factSources": [
+    "https://www.yisseoul.org/academics/middle",
+    "https://drive.google.com/file/d/1z0-rIRdguNFUWUh65BFeH2PUAQn2olA8/view",
+    "https://www.yisseoul.org/news/ms-field-day-26"
+   ]
+  },
+  "athletic": {
+   "name": "Athletic Building",
+   "nameKo": "체육관",
+   "kicker": "Home of the Guardians",
+   "blurb": "Guardian teams train, race and compete here. YISS lists 28 athletic teams across its divisions.",
+   "facts": [
+    "The campus has two gymnasiums and an indoor aquatics center.",
+    "The pool reopened in September 2019 after a three-month renovation.",
+    "A floor-to-ceiling pool mural shows four strokes and dampens echoes."
+   ],
+   "source": "https://www.yisseoul.org/student-life/athletics",
+   "factSources": [
+    "https://drive.google.com/file/d/1z0-rIRdguNFUWUh65BFeH2PUAQn2olA8/view",
+    "https://www.yisseoul.org/news/aquatics-facilities-reopens-after-extensive-renovations",
+    "https://www.yisseoul.org/news/aquatics-facilities-reopens-after-extensive-renovations"
+   ]
+  },
+  "auditorium": {
+   "name": "Auditorium",
+   "nameKo": "강당",
+   "kicker": "Curtain up",
+   "blurb": "Plays, musicals and concerts happen on this stage. The auditorium has 500 seats.",
+   "facts": [
+    "High school students staged the musical Annie in April 2026.",
+    "High school students can perform in two major productions a year.",
+    "Jazz band, band, choir and orchestra shared a Variety Concert in 2026."
+   ],
+   "source": "https://drive.google.com/file/d/1z0-rIRdguNFUWUh65BFeH2PUAQn2olA8/view",
+   "factSources": [
+    "https://www.yisseoul.org/news/annie-26",
+    "https://www.yisseoul.org/student-life/arts",
+    "https://www.yisseoul.org/news/variety-concert"
+   ]
+  },
+  "field": {
+   "name": "Turf Field",
+   "nameKo": "인조잔디 운동장",
+   "kicker": "Kick-off",
+   "blurb": "A full-size turf soccer field, and the place where the whole school gathers for big outdoor events.",
+   "facts": [
+    "FunFest filled the field in October 2026 as YISS turned 20.",
+    "The varsity soccer teams play in the KAIAC league.",
+    "Students, clubs and parents run most of the FunFest booths."
+   ],
+   "source": "https://drive.google.com/file/d/1z0-rIRdguNFUWUh65BFeH2PUAQn2olA8/view",
+   "factSources": [
+    "https://www.yisseoul.org/news/a-carnival-for-20-years-of-yiss",
+    "https://www.yisseoul.org/news/varsity-girls-soccer-26",
+    "https://www.yisseoul.org/news/a-carnival-for-20-years-of-yiss"
+   ]
+  },
+  "courts": {
+   "name": "Tennis Courts",
+   "nameKo": "테니스장",
+   "kicker": "Game, set",
+   "blurb": "Tennis is a Guardian sport in both middle school and high school.",
+   "facts": [
+    "High school tennis is listed as a fall sport.",
+    "The middle school team plays its season in spring."
+   ],
+   "source": "https://www.yisseoul.org/student-life/athletics",
+   "factSources": [
+    "https://en.wikipedia.org/wiki/Yongsan_International_School_of_Seoul",
+    "https://www.yisseoul.org/news/ms-tennis-26"
+   ]
+  },
+  "bus-loop": {
+   "name": "Bus Loop",
+   "nameKo": "버스 승하차장",
+   "kicker": "All aboard",
+   "blurb": "School buses link the campus with nearly all major areas of Seoul.",
+   "facts": [
+    "The fleet has 20 buses.",
+    "An average ride takes 25 to 30 minutes.",
+    "Routes are redrawn each year to match where families live."
+   ],
+   "source": "https://www.yisseoul.org/about/services",
+   "factSources": [
+    "https://www.yisseoul.org/about/services",
+    "https://www.yisseoul.org/about/services",
+    "https://www.yisseoul.org/about/services"
+   ]
+  },
+  "hangangjin": {
+   "name": "Hangangjin Station",
+   "nameKo": "한강진역",
+   "kicker": "Seoul Subway Line 6",
+   "blurb": "The subway stop beside campus. It sits on Line 6, one stop from Itaewon.",
+   "facts": [
+    "The station opened on March 9, 2001.",
+    "Its station number is 631.",
+    "Its neighbours on Line 6 are Itaewon and Beotigogae."
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hangangjin_station",
+   "factSources": [
+    "https://en.wikipedia.org/wiki/Hangangjin_station",
+    "https://en.wikipedia.org/wiki/Hangangjin_station",
+    "https://en.wikipedia.org/wiki/Hangangjin_station"
+   ]
+  },
+  "blue-square": {
+   "name": "Blue Square",
+   "nameKo": "블루스퀘어",
+   "kicker": "Musicals and concerts",
+   "blurb": "A theatre complex down the road from school, with one hall for musicals and one for concerts.",
+   "facts": [
+    "It opened on November 4, 2011 with the musical Zorro.",
+    "It is directly connected to Hangangjin Station.",
+    "Blue stands for hope, and Square for an open gathering place.",
+    "Its operator estimated about 10 million visitors by 2021."
+   ],
+   "source": "https://mediahub.seoul.go.kr/archives/179651",
+   "factSources": [
+    "https://mediahub.seoul.go.kr/archives/179651",
+    "https://mediahub.seoul.go.kr/archives/179651",
+    "https://mediahub.seoul.go.kr/archives/179651",
+    "https://seoul.co.kr/news/life/performance/2021/11/22/20211122500128"
+   ]
+  },
+  "n-seoul-tower": {
+   "name": "N Seoul Tower",
+   "nameKo": "남산서울타워",
+   "kicker": "On top of Namsan",
+   "blurb": "The tower on the Namsan skyline. It began as a broadcasting tower and is now a symbol of the city.",
+   "facts": [
+    "The tower is 236 metres tall.",
+    "Namsan, the hill below it, is about 270 metres high.",
+    "Its observation decks opened to the public in October 1980.",
+    "The name N Seoul Tower dates from a 2005 reopening."
+   ],
+   "source": "https://en.wikipedia.org/wiki/N_Seoul_Tower",
+   "factSources": [
+    "https://en.wikipedia.org/wiki/N_Seoul_Tower",
+    "https://en.wikipedia.org/wiki/Namsan_(Seoul)",
+    "https://en.wikipedia.org/wiki/N_Seoul_Tower",
+    "https://en.wikipedia.org/wiki/N_Seoul_Tower"
+   ]
+  }
+ },
+ "journal": [
+  {
+   "id": "credits",
+   "category": "Academics",
+   "title": "The 24-credit diploma",
+   "body": "A YISS diploma takes 24 credits: 4 English, 4 theology, ethics and values, 3 social studies, 3 electives, 2 each in math, science, foreign language and fine arts, and 1 each in PE and technology. These are the 2026-27 requirements.",
+   "source": "https://drive.google.com/file/d/1yzTEPJvMYO70pLk1YJlDTtNwE6_FmylF/view",
+   "landmark": "high-school"
+  },
+  {
+   "id": "one-credit",
+   "category": "Academics",
+   "title": "How a credit works",
+   "body": "Pass a one-year course and you earn one credit. Pass a one-semester course and you earn half. Science credits for graduation must come from biology, chemistry or physics.",
+   "source": "https://drive.google.com/file/d/1z0-rIRdguNFUWUh65BFeH2PUAQn2olA8/view",
+   "landmark": "high-school"
+  },
+  {
+   "id": "ap-courses",
+   "category": "Academics",
+   "title": "27 AP courses",
+   "body": "YISS lists 27 AP classes. The 2026-27 choices run from Calculus BC and Physics C to Psychology, Drawing, Chinese and Cybersecurity.",
+   "source": "https://drive.google.com/file/d/1yzTEPJvMYO70pLk1YJlDTtNwE6_FmylF/view",
+   "landmark": "high-school"
+  },
+  {
+   "id": "ap-limits",
+   "category": "Academics",
+   "title": "AP starts in grade 10",
+   "body": "Students can begin AP in 10th grade with one class. The limit is two in 11th grade and two in 12th, though the school can approve an extra one. An AP grade of C- or higher adds one point to the GPA scale.",
+   "source": "https://drive.google.com/file/d/1yzTEPJvMYO70pLk1YJlDTtNwE6_FmylF/view",
+   "landmark": "high-school"
+  },
+  {
+   "id": "ap-capstone",
+   "category": "Academics",
+   "title": "AP Capstone",
+   "body": "AP Seminar and AP Research teach students to build and defend their own research. The full Capstone Diploma needs a score of 3 or more in both, plus four other AP exams. Two YISS students earned it in 2018-19.",
+   "source": "https://www.yisseoul.org/news/yiss-celebrates-its-ap-award-recipients",
+   "landmark": "high-school"
+  },
+  {
+   "id": "languages",
+   "category": "Academics",
+   "title": "Four world languages",
+   "body": "High school students can study Japanese, Korean, Mandarin or Spanish through level IV. There are also two Korean Literature courses, and AP classes in Chinese and Spanish (2026-27).",
+   "source": "https://drive.google.com/file/d/1yzTEPJvMYO70pLk1YJlDTtNwE6_FmylF/view",
+   "landmark": "high-school"
+  },
+  {
+   "id": "feudalism",
+   "category": "Academics",
+   "title": "Lords, merchants and serfs",
+   "body": "In spring 2026, Ancient World History students each took a role in medieval society. They wore role badges around school and worked out how their character would face a plague or a revolt.",
+   "source": "https://www.yisseoul.org/news/feudalism-project",
+   "landmark": "high-school"
+  },
+  {
+   "id": "nics-oasis",
+   "category": "Academics",
+   "title": "NICS and Oasis",
+   "body": "YISS has two programs. NICS students take Bible class and go to weekly chapel. Oasis students take character education or philosophy and attend an assembly nicknamed Ossembly. Oasis is for students who practise a faith other than Christianity.",
+   "source": "https://www.yisseoul.org/admissions/faq",
+   "landmark": "high-school"
+  },
+  {
+   "id": "kaiac",
+   "category": "Athletics",
+   "title": "The KAIAC league",
+   "body": "Guardian teams play in KAIAC, a conference of international schools and US Department of Defense schools in Korea. It covers more than sport: there are KAIAC speech and debate and robotics events too.",
+   "source": "https://www.yisseoul.org/student-life/athletics",
+   "landmark": "athletic"
+  },
+  {
+   "id": "acsc",
+   "category": "Athletics",
+   "title": "ACSC: away games in Asia",
+   "body": "High school teams also compete in the Asia Christian Schools Conference. In the 2025-26 school year that meant volleyball in Chiang Mai, girls soccer in Jakarta, and track and field in Manila.",
+   "source": "https://www.yisseoul.org/student-life/athletics",
+   "landmark": "athletic"
+  },
+  {
+   "id": "seasons",
+   "category": "Athletics",
+   "title": "Three sports seasons",
+   "body": "High school sport follows the year. Fall brings cross country, tennis and volleyball. Winter is for basketball, swimming and cheerleading. Spring means soccer and track and field.",
+   "source": "https://en.wikipedia.org/wiki/Yongsan_International_School_of_Seoul",
+   "landmark": "courts"
+  },
+  {
+   "id": "track-2026",
+   "category": "Athletics",
+   "title": "Twenty new records",
+   "body": "The 2026 track and field team set 20 school records. The girls won the ACSC title for the third year in a row, and the combined team ranked second in KAIAC.",
+   "source": "https://www.yisseoul.org/news/track-and-field-26",
+   "landmark": "field"
+  },
+  {
+   "id": "volleyball-2025",
+   "category": "Athletics",
+   "title": "Volleyball champions",
+   "body": "The boys volleyball team lost the 2024 KAIAC final to Seoul Foreign School. On November 1, 2025 they came back and won the championship in four sets.",
+   "source": "https://www.yisseoul.org/news/vbv-2025",
+   "landmark": "athletic"
+  },
+  {
+   "id": "time-trials",
+   "category": "Athletics",
+   "title": "Time Trials",
+   "body": "The swim season opens with Time Trials, run like a real meet with heats and officials. In August 2026 more than 100 elementary swimmers raced on the same day as middle and high school athletes.",
+   "source": "https://www.yisseoul.org/news/swim-time-trials-2627",
+   "landmark": "athletic"
+  },
+  {
+   "id": "homecoming",
+   "category": "Athletics",
+   "title": "Homecoming and pep rally",
+   "body": "Homecoming Week in January 2019 brought 34 alumni back to school. There was an alumni game against staff, a lunch, a pep rally for the whole school and a basketball game against Osan.",
+   "source": "https://www.yisseoul.org/news/homecoming-week-continues-to-grow",
+   "landmark": "athletic"
+  },
+  {
+   "id": "club-scene",
+   "category": "Clubs",
+   "title": "More than 60 activities",
+   "body": "YISS counts over 60 clubs and activities across the school. High school groups include Model UN, speech and debate, robotics, National Honor Society and Tri-M, the music honor society.",
+   "source": "https://www.yisseoul.org/about",
+   "landmark": "high-school"
+  },
+  {
+   "id": "mun",
+   "category": "Clubs",
+   "title": "Model United Nations",
+   "body": "Delegates take on a country or a role and argue its case. At the GECMUN conference on Jeju in March 2026, 22 YISS students won 13 awards and the Best Delegation prize for the second year running.",
+   "source": "https://www.yisseoul.org/news/gecmun-26",
+   "landmark": "high-school"
+  },
+  {
+   "id": "forensics",
+   "category": "Clubs",
+   "title": "Forensics means speeches",
+   "body": "In school leagues, forensics is speech and debate, not crime labs. In October 2026 YISS hosted eight schools for the first KAIAC meet of the season and finished third.",
+   "source": "https://www.yisseoul.org/news/speaking-up-yiss-hosts-kaiac-forensics-and-takes-3rd",
+   "landmark": "high-school"
+  },
+  {
+   "id": "vex",
+   "category": "Clubs",
+   "title": "Robots at the ready",
+   "body": "The high school VEX Robotics program began in 2025-26. Two teams designed, built and programmed robots for their first tournament in December 2025, and both won matches.",
+   "source": "https://www.yisseoul.org/news/yiss-vex-robotics-team-excels-in-first-tournament",
+   "landmark": "high-school"
+  },
+  {
+   "id": "aqt",
+   "category": "Clubs",
+   "title": "Quick on the buzzer",
+   "body": "The Academic Quiz Team answers fast questions on everything from science to mythology. In November 2025 the A team won a KAIAC tournament for the first time in school history.",
+   "source": "https://www.yisseoul.org/news/hs-aqt-2025",
+   "landmark": "high-school"
+  },
+  {
+   "id": "banquet",
+   "category": "Clubs",
+   "title": "Winter Banquet",
+   "body": "The Winter Banquet is the high school formal. The February 2026 theme was A Night in Hollywood, with 202 students, a buffet dinner and a set from a student band.",
+   "source": "https://www.yisseoul.org/news/winter-banquet-26",
+   "landmark": "high-school"
+  },
+  {
+   "id": "two-shows",
+   "category": "Arts",
+   "title": "Two shows a year",
+   "body": "High school students can take part in two big productions each year, on stage or in the crew. In 2025-26 they were the comedy Bringing Down the House and the musical Annie.",
+   "source": "https://www.yisseoul.org/news/its-awards-26",
+   "landmark": "auditorium"
+  },
+  {
+   "id": "ensembles",
+   "category": "Arts",
+   "title": "Band, choir and strings",
+   "body": "High school music choices in 2026-27 include Concert Band, Jazz Band, Strings, Concert Choir, Yongsan Singers and Yongsan Chamber Choir.",
+   "source": "https://drive.google.com/file/d/1yzTEPJvMYO70pLk1YJlDTtNwE6_FmylF/view",
+   "landmark": "auditorium"
+  },
+  {
+   "id": "marching",
+   "category": "Arts",
+   "title": "First march",
+   "body": "In September 2025 the high school concert band marched in the Yongsan National Heritage Night Festival parade. It was the band's first city-wide festival, after four weeks of marching practice.",
+   "source": "https://www.yisseoul.org/news/marching-band",
+   "landmark": "main-gate"
+  },
+  {
+   "id": "music-festivals",
+   "category": "Arts",
+   "title": "Music on the road",
+   "body": "In March 2026, YISS band students went to an ACSC festival in Penang, Malaysia, while orchestra students went to one in Hong Kong. Each group rehearsed with players from other schools, then gave a concert.",
+   "source": "https://www.yisseoul.org/news/acsc-music-festivals-2026",
+   "landmark": "auditorium"
+  },
+  {
+   "id": "goes",
+   "category": "Service",
+   "title": "What GOES stands for",
+   "body": "GOES is short for Guardians Outreach Education and Service. High school students use spring break to serve and learn, either in Korea or elsewhere in Asia.",
+   "source": "https://drive.google.com/file/d/1z0-rIRdguNFUWUh65BFeH2PUAQn2olA8/view",
+   "landmark": "high-school"
+  },
+  {
+   "id": "goes-chiangmai",
+   "category": "Service",
+   "title": "GOES to Chiang Mai",
+   "body": "In spring 2026, 21 students travelled to Chiang Mai in Thailand. They visited a mountain village, swapped dances and skits with the people there, and led crafts, music and sports at a local school.",
+   "source": "https://www.yisseoul.org/news/goes-chiangmai-26",
+   "landmark": "bus-loop"
+  },
+  {
+   "id": "goes-namhae",
+   "category": "Service",
+   "title": "GOES to Namhae",
+   "body": "Another 2026 team stayed in Korea. On Namhae Island they harvested spinach, helped mend terraced stone walls, planted flowers and learned Korean percussion such as the janggu (장구).",
+   "source": "https://www.yisseoul.org/news/goes-namhae-26",
+   "landmark": "bus-loop"
+  },
+  {
+   "id": "nhs",
+   "category": "Service",
+   "title": "National Honor Society",
+   "body": "NHS looks for scholarship, service, leadership and character. The YISS chapter had 64 members after its August 2024 induction. Projects have included handmade cards for high school teachers.",
+   "source": "https://www.yisseoul.org/news/nhs-induction-2024",
+   "landmark": "high-school"
+  },
+  {
+   "id": "shoeboxes",
+   "category": "Service",
+   "title": "350 shoeboxes",
+   "body": "In late 2025 the school packed 350 gift boxes for children in the Philippines, Mongolia and Cambodia. Student leaders from all three divisions helped put them together.",
+   "source": "https://www.yisseoul.org/news/occ-25",
+   "landmark": "elementary"
+  },
+  {
+   "id": "origins",
+   "category": "History",
+   "title": "From ICS to YISS",
+   "body": "The school began in 1990 as International Christian School of Seoul. In 2006 it moved to this new campus and took the name Yongsan International School of Seoul.",
+   "source": "https://www.yisseoul.org/about/history",
+   "landmark": "main-gate"
+  },
+  {
+   "id": "two-boards",
+   "category": "History",
+   "title": "Who runs the school",
+   "body": "Two boards share the work. The Korea Foreign Schools Foundation, set up in 2004, owns the buildings and approves the finances. The Network of International Christian Schools handles school operations.",
+   "source": "https://www.yisseoul.org/about/history",
+   "landmark": "main-gate"
+  },
+  {
+   "id": "truth-excellence-diversity",
+   "category": "History",
+   "title": "Truth, excellence, diversity",
+   "body": "These three words are the core values of YISS. The mission asks students, parents and Christian educators to work on them together. The vision hopes graduates will lead by serving others.",
+   "source": "https://www.yisseoul.org/about",
+   "landmark": "main-gate"
+  },
+  {
+   "id": "guardian",
+   "category": "History",
+   "title": "Why a Guardian?",
+   "body": "The mascot is inspired by Admiral Yi Sun-sin (이순신), remembered for courage, perseverance and leadership. The Guardian Way is the school honor code, built on compassion, respect, creativity and collaboration.",
+   "source": "https://www.yisseoul.org/about",
+   "landmark": "athletic"
+  },
+  {
+   "id": "admiral-yi",
+   "category": "History",
+   "title": "Thirteen ships",
+   "body": "Admiral Yi Sun-sin (이순신, 1545-1598) was born in what is now central Seoul. At Myeongnyang he led 13 ships to victory over a fleet of at least 133. His war diaries are in UNESCO's Memory of the World.",
+   "source": "https://en.wikipedia.org/wiki/Yi_Sun-sin",
+   "landmark": "n-seoul-tower"
+  },
+  {
+   "id": "turkey-bowl",
+   "category": "History",
+   "title": "The Turkey Bowl",
+   "body": "It sounds like football, but it is soccer: the Dads' Club against school staff. The 18th match, in November 2025, ended 6-1 to the dads. A shared turkey lunch comes after the final whistle.",
+   "source": "https://www.yisseoul.org/news/turkey-bowl-25",
+   "landmark": "field"
+  }
+ ],
+ "missions": {
+  "late-for-class": {
+   "title": "Late for Class",
+   "brief": "The bell is coming and your bag is open. Reach all five doors in order before time runs out.",
+   "win": "Made it! You slide in just before the bell. Nobody saw a thing.",
+   "lose": "The bell wins this round. Tie your shoes and try again."
+  },
+  "penalty-kicks": {
+   "title": "Penalty Kicks",
+   "brief": "Five balls, one goal, and a crowd that exists only in your head. Pick a corner and shoot.",
+   "win": "Top corner! The imaginary crowd goes wild.",
+   "lose": "The crossbar says thanks for the visit. Five more?"
+  },
+  "bus-run": {
+   "title": "Bus Run",
+   "brief": "You have the keys to a big school bus. Hit every checkpoint and bring it home in one piece.",
+   "win": "Smooth driving! Every stop made and every mirror still attached.",
+   "lose": "Running late! The next bus is also yours. Go again."
+  }
+ },
+ "sources": [
+  {
+   "title": "YISS High School Profile 2026-27 (linked from https://yis.to/hsprofile)",
+   "url": "https://drive.google.com/file/d/1yzTEPJvMYO70pLk1YJlDTtNwE6_FmylF/view"
+  },
+  {
+   "title": "YISS admissions brochure (linked from https://yis.to/brochure)",
+   "url": "https://drive.google.com/file/d/1z0-rIRdguNFUWUh65BFeH2PUAQn2olA8/view"
+  },
+  {
+   "title": "YISS: High School",
+   "url": "https://www.yisseoul.org/academics/high"
+  },
+  {
+   "title": "YISS: Middle School",
+   "url": "https://www.yisseoul.org/academics/middle"
+  },
+  {
+   "title": "YISS: Academics",
+   "url": "https://www.yisseoul.org/academics"
+  },
+  {
+   "title": "YISS: About",
+   "url": "https://www.yisseoul.org/about"
+  },
+  {
+   "title": "YISS: History and Governance",
+   "url": "https://www.yisseoul.org/about/history"
+  },
+  {
+   "title": "YISS: Campus Services",
+   "url": "https://www.yisseoul.org/about/services"
+  },
+  {
+   "title": "YISS: Admissions FAQ",
+   "url": "https://www.yisseoul.org/admissions/faq"
+  },
+  {
+   "title": "YISS: Athletics",
+   "url": "https://www.yisseoul.org/student-life/athletics"
+  },
+  {
+   "title": "YISS: Arts",
+   "url": "https://www.yisseoul.org/student-life/arts"
+  },
+  {
+   "title": "YISS: High School Profile 2025",
+   "url": "https://www.yisseoul.org/news/hsprofile-2025"
+  },
+  {
+   "title": "Wikipedia: Yongsan International School of Seoul",
+   "url": "https://en.wikipedia.org/wiki/Yongsan_International_School_of_Seoul"
+  },
+  {
+   "title": "Wikipedia: Hangangjin station",
+   "url": "https://en.wikipedia.org/wiki/Hangangjin_station"
+  },
+  {
+   "title": "Korean Wikipedia: 한강진역",
+   "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B0%95%EC%A7%84%EC%97%AD"
+  },
+  {
+   "title": "Wikipedia: N Seoul Tower",
+   "url": "https://en.wikipedia.org/wiki/N_Seoul_Tower"
+  },
+  {
+   "title": "Wikipedia: Namsan",
+   "url": "https://en.wikipedia.org/wiki/Namsan_(Seoul)"
+  },
+  {
+   "title": "Wikipedia: Yi Sun-sin",
+   "url": "https://en.wikipedia.org/wiki/Yi_Sun-sin"
+  },
+  {
+   "title": "Seoul city news on the opening of Blue Square (2011, Korean)",
+   "url": "https://mediahub.seoul.go.kr/archives/179651"
+  },
+  {
+   "title": "Seoul Shinmun on ten years of Blue Square (2021, Korean)",
+   "url": "https://seoul.co.kr/news/life/performance/2021/11/22/20211122500128"
+  },
+  {
+   "title": "Korea JoongAng Daily on the choice of school operator (2006)",
+   "url": "https://www.koreajoongangdaily.com/korea/christian-school-operator-tapped-for-yongsan-foreign/10634519"
+  }
+ ],
+ "notes": [
+  "Unofficial student project. The school did not write or approve this text.",
+  "factSources is an optional extra: entry i is the source of facts[i] for that landmark. Journal sources carry the main claim; a few entries combine it with the pages listed in the next note.",
+  "Extra journal sources: acsc also uses the news posts vgv-2025, varsity-girls-soccer-26 and track-and-field-26; kaiac uses the forensics and VEX posts; guardian and one-credit use the admissions brochure and profile; club-scene and nics-oasis also use the profile and the Academics page; nhs uses nhs-25.",
+  "Enrolment: the High School web page says 290 students and 66 graduates; the 2026-27 profile says 289 students and a Class of 2027 of 66. A September 2026 news post says 65 seniors. The profile figure is used.",
+  "Countries: the 2026-27 profile says 25, the About page says 45+, the brochure and FAQ say more than 50, and Wikipedia says 43. The newest dated official figure is used; the others may count nationality differently.",
+  "Graduation: the undated brochure lists 1 foreign language credit and 4 elective credits. The 2023-24, 2025-26 and 2026-27 profiles list 2 and 3. Both versions total 24. The profile is used.",
+  "Class size: the brochure says 14 on average; the 2026-27 profile says 13.",
+  "AP count: the About page says 27. The 2026-27 profile also lists 27 AP titles when AP Economics: Micro and Macro is counted once.",
+  "AP Capstone: rules and award numbers come from a 2018-19 news post. AP Seminar and AP Research are still on the 2026-27 course list, but no newer Capstone results were found.",
+  "KAIAC: the Athletics page spells out International Activities Conference; the brochure and news posts say Interscholastic. Only the initials are used.",
+  "Sports seasons, the 2017 gate renovation and the end date of the KFSF and NICS agreement (2026) appear only on Wikipedia. The end date could not be confirmed, so it is left out of the game.",
+  "Blue Square: the 2011 city article gives 1,691 seats for the musical hall; later listings give 1,766. No seat count is shown.",
+  "Homecoming and the pep rally are documented here only for January 2019, so the entry is dated and does not claim the format is unchanged.",
+  "No source describes the tennis courts themselves, so that entry covers the sport. No source ties the pool or gyms to one block; the text says they are on campus.",
+  "Korean labels for places on campus, such as 강당 and 정문, are ordinary translations, not official building names.",
+  "School day times and class rotation are left out under the no-timetables rule."
+ ]
+}
