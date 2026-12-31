@@ -1,0 +1,7 @@
+node_modules
+dist
+# Other people's photos and aerials, and private working notes
+reference
+DETAILS.md
+CONTRACT.md
+.DS_Store
